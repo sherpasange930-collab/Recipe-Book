@@ -1,0 +1,10 @@
+
+<h2>Edit Recipe</h2>
+<form method="post">
+{% csrf_token %}
+<input name="name" value="{{ recipe.name }}"><br>
+<input name="category" value="{{ recipe.category }}"><br>
+<textarea name="ingredients">{{ recipe.ingredients }}</textarea><br>
+<textarea name="steps">{{ recipe.steps }}</textarea><br>
+<button>Save</button>
+</form>

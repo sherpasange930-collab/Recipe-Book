@@ -1,0 +1,10 @@
+
+<h2>Add Recipe</h2>
+<form method="post">
+{% csrf_token %}
+<input name="name" placeholder="Name"><br>
+<input name="category" placeholder="Category"><br>
+<textarea name="ingredients"></textarea><br>
+<textarea name="steps"></textarea><br>
+<button>Add</button>
+</form>
